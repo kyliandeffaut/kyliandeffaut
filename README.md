@@ -1,26 +1,40 @@
-# Kylian Deffaut
+<h1 align="center">Kylian Deffaut</h1>
 
-Étudiant en Master Cyber-défense et sécurité de l'information à l'INSA Hauts-de-France. Je m'oriente vers la sécurité défensive, côté SOC et Blue Team.
+<p align="center">
+Étudiant en Master Cyber-défense et sécurité de l'information — INSA Hauts-de-France<br>
+Orienté SOC et Blue Team · à la recherche d'un stage de fin d'études (analyste SOC, 2028)
+</p>
 
-Je cherche un stage de fin d'études de 6 mois comme analyste SOC pour 2028, si possible avec une perspective d'embauche.
+---
 
-## Ce que je fais
+## À propos
 
-Je passe le plus clair de mon temps sur de la pratique : un home lab, de l'analyse de logs avec un SIEM, et du reverse engineering. En parallèle, je développe des applications mobiles et web, dont une publiée sur le Play Store.
+Je me spécialise en sécurité défensive. Le plus clair de mon temps passe dans la pratique : un home lab, de l'analyse de logs avec un SIEM, de l'investigation de scénarios d'attaque et du reverse engineering. Je développe aussi des applications mobiles et web, dont une publiée sur le Play Store.
 
-## Compétences
+Objectif : un stage de fin d'études de 6 mois comme analyste SOC pour 2028, si possible avec une perspective d'embauche.
 
-Côté cybersécurité : Splunk et Wazuh, analyse de logs, réponse à incident, MITRE ATT&CK, tests d'intrusion (Metasploit, Nmap, Kali) et reverse engineering (Ghidra, x64dbg). Je m'entraîne régulièrement sur TryHackMe et sur des CrackMes.
+## Cybersécurité
 
-Côté développement : Dart, Python et C, avec Flutter et Firebase pour le mobile et le web.
+- SIEM et détection : Splunk (dataset Boss of the SOC), Wazuh
+- Blue Team : analyse de logs, réponse à incident, MITRE ATT&CK
+- Offensif : tests d'intrusion, Metasploit, Nmap, Kali
+- Reverse engineering : Ghidra, x64dbg
+- Entraînement régulier sur TryHackMe et des CrackMes
 
-## Quelques projets
+## Développement
 
-- [pentest-metasploitable2](https://github.com/kyliandeffaut/pentest-metasploitable2) : test d'intrusion d'un serveur vulnérable, du scan jusqu'à l'accès root, avec un rapport complet (findings notés CVSS, remédiations).
-- [PartyBox](https://github.com/kyliandeffaut/PartyBox) : application de jeux multijoueur publiée sur le Play Store, en Flutter et Firebase.
-- [club_connect](https://github.com/kyliandeffaut/club_connect) : application de gestion de club sportif, une alternative gratuite à SportEasy.
+- Langages : Dart, Python, C
+- Mobile et web : Flutter, Firebase (authentification, Firestore, hébergement)
 
-## Me contacter
+## Projets
+
+| Projet | Description |
+|--------|-------------|
+| [pentest-metasploitable2](https://github.com/kyliandeffaut/pentest-metasploitable2) | Test d'intrusion d'un serveur vulnérable, du scan jusqu'à l'accès root, avec un rapport complet (findings notés CVSS, remédiations). |
+| [PartyBox](https://github.com/kyliandeffaut/PartyBox) | Application de jeux multijoueur publiée sur le Play Store (Flutter, Firebase). |
+| [club_connect](https://github.com/kyliandeffaut/club_connect) | Application de gestion de club sportif, une alternative gratuite à SportEasy (Flutter, Firebase). |
+
+## Contact
 
 - LinkedIn : [kylian-deffaut](https://www.linkedin.com/in/kylian-deffaut-188a21181/)
 - Email : kylian.deffaut@gmail.com
